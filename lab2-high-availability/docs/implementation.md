@@ -1,6 +1,6 @@
-#High Availability Lab Steps
+# High Availability Lab Steps
 
-##1. Verify Default VPC + AWS Region
+## 1. Verify Default VPC + AWS Region
 * Made sure that my VPC was the default VPC
 * Double checked US East had 2+ AZs
 
