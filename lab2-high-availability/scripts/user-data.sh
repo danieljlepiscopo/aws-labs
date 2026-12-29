@@ -1,6 +1,5 @@
 #!/bin/bash
 # EC2 user data for Amazon Linux 2023.
-# install httpd (Linux 2 version)
 
 # Install and start Apache
 dnf install -y httpd
