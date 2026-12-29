@@ -28,7 +28,7 @@
 * Name: ha-webserver-template
 * Description: Initial high availability web server
 * App/OS: Quick Start, Amazon Linux, Amazon Linux 2023 AMI (64-bit x86)
-* Instance Type: t3.miro
+* Instance Type: t3.micro
 * Key Pair: Don't include in launch template
 * Firewall: webserver-sg
 
@@ -78,5 +78,5 @@ Health Checks:
 * Maximum: 4
 
 * Automatic scaling - No Scaling Options: Enabled
-* Instance Maintenance Policy - No Policy: Enabled
+* Instance Maintenance Policy - No Policy: None
 * Monitoring - Enable group metrics collection within CloudWatch: Enabled
