@@ -8,14 +8,14 @@
 * alb-sg - allows incoming HTTP traffic from the internet
 * webserver-sg - allows incoming HTTP traffic only from the ALB-SG
 
-alb-sg:
+### alb-sg:
 Name: alb-sg
 Description: Allow HTTP traffic to Application Load Balancer
 VPC: default VPC
 Inbound Rules: HTTP, 80, 0.0.0.0/0
 Outbound Rules: Allow all traffic
 
-webserver-sg:
+### webserver-sg:
 Name: webserver-sg
 Description: Allow HTTP only from ALB
 VPC: default VPC
@@ -24,7 +24,7 @@ Outbound Rules: Allow all traffic
 
 ## 3. EC2 Launch Template
 
-ha-webserver-template:
+### ha-webserver-template:
 Name: ha-webserver-template
 Description: Initial high availability web server
 App/OS: Quick Start, Amazon Linux, Amazon Linux 2023 AMI (64-bit x86)
@@ -36,7 +36,7 @@ Add the startup script
 
 ## 4. Target Group
 
-webserver-tg:
+### webserver-tg:
 Name: webserver-tg
 Target Type: Instances
 Protocol: HTTP
@@ -53,7 +53,7 @@ Success Code: 200
 
 ## 5. Application Load Balancer
 
-ha-webserver-alb:
+### ha-webserver-alb:
 Name: ha-webserver-alb
 Scheme: Internet-facing
 IP Address Type: IPv4
@@ -63,7 +63,7 @@ Listener and Routing: HTTP, 80, Forward to, webserver-tg
 
 ## 6. Auto Scaling Group
 
-ha-webserver-asg:
+### ha-webserver-asg:
 Name: ha-webserver-asg
 Launch Template: ha-webserver-template
 Version: Latest
