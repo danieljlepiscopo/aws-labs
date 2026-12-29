@@ -2,7 +2,8 @@
 This lab demonstrates networking fundamentals applied to AWS infra using VPC, public/private subnets, routing and security.
 
 ## Diagrams
-### Topology Overview
+### Architecture Overview
+![Logical Topology](architecture/lab2_diagram.png)
 
 ### Logical Topology
 
