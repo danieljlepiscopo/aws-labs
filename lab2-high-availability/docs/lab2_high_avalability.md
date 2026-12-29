@@ -1,8 +1,8 @@
 # High Availability
 
-For this lab,
+For this lab, 
 
-We will go through these concepts in this specific lab:
+We will go through these concepts in this sequence: 
 1. **Verify Default VPC + AWS Region**
 2. **Security Groups**
 3. **EC2 Launch Template**
