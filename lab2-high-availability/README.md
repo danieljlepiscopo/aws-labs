@@ -1,7 +1,7 @@
-# Lab 2: High Avalability
+# Lab 2: High Availability
 
 ## Overview
-This lab runs an Apache web application on EC2 instances in more than one Availability Zone (AZ). An Application Load Balancer (ALB) send traffic only to healthy instances, and an Auto Scaling Group (ASG) will replace any instances that fail health checks. The group keeps two instances running and has room to grow to four; no scaling policy has been added.
+This lab runs an Apache web application on EC2 instances in more than one Availability Zone (AZ). An Application Load Balancer (ALB) sends traffic only to healthy instances, and an Auto Scaling Group (ASG) will replace any instances that fail health checks. The group keeps two instances running and has room to grow to four; no scaling policy has been added.
 
 ## Diagram
 ### Architecture Overview
