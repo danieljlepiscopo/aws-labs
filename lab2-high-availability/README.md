@@ -5,7 +5,7 @@ This lab runs an Apache web application on EC2 instances in more than one Availa
 
 ## Diagram
 ### Architecture Overview
-![Logical Topology](architecture/lab2_diagram.png)
+![Architecture Diagram](architecture/lab2_diagram.png)
 
 ## AWS Services
 | Service | Job |
