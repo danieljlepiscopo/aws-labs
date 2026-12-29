@@ -4,9 +4,10 @@ A list of comprehensive cloud labs I've built in AWS.
 ## Goal
 My goal for this repo is to build hands-on labs at the AWS SAA level. These labs will include concepts like:
 
-- EC2 Auto Scaling and Load Balancers
-- VPC (Virtual Private Cloud), public/private subnets, routing tables, and security groups
-- Databases
+- EC2 Instances (VMs)
+- Auto Scaling Groups (ASG) and Elastic Load Balancers (ELB)
+- VPC (Virtual Private Cloud), public/private subnets, routing tables, and monitoring
+- Databases (Aurora)
 - Security (NACLs), Security Groups (SGs)
 - Cloud Automation (Terraform)
 
