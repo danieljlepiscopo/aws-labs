@@ -14,7 +14,7 @@ My goal for this repo is to build hands-on labs at the AWS SAA level. These labs
 
 | Lab # | Topic | Skills | Status |
 |------|------|---------|------|
-| Lab 1 | Network Foundation | VPC, public/private subnets, routing tables, and security groups | Planned |
+| Lab 1 | Network Foundation | VPC, public/private subnets, routing tables, and security groups | In-Progress |
 | Lab 2 | High Availability | ALB, ASG, Multi-AZ, health checks, and monitoring | Completed |
 | Lab 3 | Database & Storage | RDS, Aurora, ElastiCache, EBS, EFS, and S3 | Planned |
 | Lab 4 | Serverless & Event Driven | Lambda, API Gateway, DynamoDB, and messaging | Planned |
