@@ -1,10 +1,10 @@
-High Availability Lab Steps
+#High Availability Lab Steps
 
-1. Verify Default VPC + AWS Region
+##1. Verify Default VPC + AWS Region
 * Made sure that my VPC was the default VPC
 * Double checked US East had 2+ AZs
 
-2. Security Groups
+##2. Security Groups
 * alb-sg - allows incoming HTTP traffic from the internet
 * webserver-sg - allows incoming HTTP traffic only from the ALB-SG
 
@@ -22,7 +22,7 @@ VPC: default VPC
 Inbound Rules: Custom, HTTP, TCP, 80, alb-sg
 Outbound Rules: Allow all traffic
 
-3. EC2 Launch Template
+##3. EC2 Launch Template
 
 ha-webserver-template:
 Name: ha-webserver-template
@@ -34,7 +34,7 @@ Firewall: webserver-sg
 
 Add the startup script
 
-4. Target Group
+##4. Target Group
 
 webserver-tg:
 Name: webserver-tg
@@ -51,7 +51,7 @@ Path: /
 Port: Traffic: Port
 Success Code: 200
 
-5. Application Load Balancer
+##5. Application Load Balancer
 
 ha-webserver-alb:
 Name: ha-webserver-alb
@@ -61,7 +61,7 @@ Network Mapping: us-east-1a, us-east-1b
 Security Groups: alb-sg
 Listener and Routing: HTTP, 80, Forward to, webserver-tg
 
-6. Auto Scaling Group
+##6. Auto Scaling Group
 
 ha-webserver-asg:
 Name: ha-webserver-asg
