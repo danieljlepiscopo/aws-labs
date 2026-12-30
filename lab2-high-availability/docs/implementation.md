@@ -6,7 +6,7 @@
 
 ## 2. Security Groups
 * **alb-sg** - allows incoming HTTP traffic from the internet
-* **webserver-sg** - allows incoming HTTP traffic only from the ALB-SG
+* **webserver-sg** - allows incoming HTTP traffic only from the alb-sg
 
 ### alb-sg
 ```bash
