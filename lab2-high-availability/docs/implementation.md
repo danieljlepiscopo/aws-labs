@@ -38,6 +38,7 @@ Key Pair: Don't include in launch template
 Firewall: webserver-sg
 ```
 Add the startup script
+![Startup Script](scripts/user-data.sh)
 
 ## 4. Target Group
 
