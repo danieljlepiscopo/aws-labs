@@ -7,7 +7,7 @@ My goal for this repo is to build hands-on labs at the AWS SAA level. These labs
 - EC2 Instances (VMs)
 - Auto Scaling Groups (ASG) and Elastic Load Balancers (ELB)
 - VPC (Virtual Private Cloud), public/private subnets, routing tables, and monitoring
-- Databases (Aurora)
+- Databases (Aurora, RDS)
 - Security (NACLs), Security Groups (SGs)
 - Cloud Automation (Terraform)
 
