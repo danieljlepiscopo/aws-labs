@@ -21,11 +21,11 @@ We will go through these concepts in this sequence:
 To get started with this lab, we should verify that we have the resources needed for this architecture. The ALB, EC2 instances, target group, etc. will all be created in the same region. To do that, we need to verify a few things:
 
 1. AWS Region
-* For me, choosing US West (Oregon) or US East (N. Virginia) makes the most sense geographically. In my case, I’m going with US East (N. Virginia).
+* For me, choosing **US West (Oregon)** or **US East (N. Virginia)** makes the most sense geographically. In my case, I’m going with US East (N. Virginia).
 1. Default VPC
 * Checking to make sure that the VPC is `default` and is in the `Available` state is all the verification we need here.
 1. Subnet Inspection
-* Lastly, we want to make sure that there are subnets in at least two Availability Zones in us-west, which there are.
+* Lastly, we want to make sure that there are subnets in at least two Availability Zones in US East, which there are.
 
 With these verification checks out of the way, we may proceed with the build-out of this lab.
 
@@ -85,12 +85,10 @@ Speaking of the startup script, you can view it here: Startup Script
 * This script provides each of the EC2 instances with its startup configuration.
 
 The script will:
-
-1. Update Amazon Linux packages.
-2. Install Apache.
-3. Enable Apache on startup.
-4. Retrieve the EC2 instance ID and Availability Zone using IMDSv2.
-5. Generate a basic webpage.
+1. Install Apache.
+2. Enable Apache on startup.
+3. Retrieve the EC2 instance ID and Availability Zone using IMDSv2.
+4. Generate a basic webpage.
 
 With the launch template now created, we can move on to the target group.
 
@@ -123,7 +121,7 @@ With the Target Group verified, let’s now take a look at building out an Appli
 
 ### **Part 5: Application Load Balancer**
 
-The Application Load Balancer (ALB) distributes incoming HTTP traffic requests across our EC2 instances. Since it’s at the Application Layer (layer 7) of the OSI model, protocols such as DNS, SMTP, and HTTPS are on the same layer. The ALB serves as an entry point to our web application from the internet—it’s the internet-facing AWS service in our architecture.
+The Application Load Balancer (ALB) distributes incoming HTTP traffic requests across our EC2 instances. The ALB serves as an entry point to our web application from the internet—it’s the internet-facing AWS service in our architecture.
 
 **ha-webserver-alb**
 ```bash
@@ -170,14 +168,14 @@ Monitoring - Enable group metrics collection within CloudWatch: Enabled
 ```
 * The goal is to have two web servers across two AZs, with the ability to scale up to four, if needed.
 
-I didn’t create a scaling policy for this lab, mainly to see how it looks later and to see the difference between maintaining availability and responding to increased demand.
+I didn’t create a scaling policy for this lab, which means that the ASG can increased demand, but mine will not.
 
 Once the ASG is deployed, the next part is verifying that the deployed EC2 instances are in a `Healthy` state. I did run into an issue where initially the EC2 instances were in an `Unhealthy` state.
 
 **Troubleshooting**
 1. The Target Group had `Unhealthy` EC2 Health checks.
 2. I looked at one of the EC2 instance logs for any errors.
-3. I checked the startup script and realized I left a space before `#!/bin/bash`
+3. I checked the startup script and realized I left a blank line above `#!/bin/bash`
 4. I created a new EC2 Launch Template version with the corrected user data script.
 5. Terminated all EC2 instances that had the previous launch template.
 6. Verified that the new EC2 instances had `Healthy` Health Checks.
