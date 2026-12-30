@@ -184,8 +184,8 @@ Once the ASG is deployed, the next part is verifying that the deployed EC2 insta
 
 Once the troubleshooting was completed, everything was working great!
 
-![Instance A](screenshots/instance_a.png)
-![Instance B](screenshots/instance_b.png)
+![Instance A](../screenshots/instance_a.png)
+![Instance B](../screenshots/instance_b.png)
 
 ### **Wrap-Up**
 
