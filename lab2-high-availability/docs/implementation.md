@@ -5,8 +5,8 @@
 * Double checked US East had 2+ AZs
 
 ## 2. Security Groups
-* alb-sg - allows incoming HTTP traffic from the internet
-* webserver-sg - allows incoming HTTP traffic only from the ALB-SG
+* **alb-sg** - allows incoming HTTP traffic from the internet
+* **webserver-sg** - allows incoming HTTP traffic only from the ALB-SG
 
 ### alb-sg
 ```bash
